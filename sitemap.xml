@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/assets/img/shotput-action.webp</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/assets/img/discus-cage.webp</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/assets/img/squad.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/privacy.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://obsidianstudiodesigns.github.io/SMART-Throwers-Academy/terms.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

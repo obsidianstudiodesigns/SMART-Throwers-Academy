@@ -1,0 +1,6 @@
+.claude/
+Thumbs.db
+.DS_Store
+og-render.png
+# Facebook photos, flyers and generated originals stay local (tools/make-assets.py reads them)
+research/

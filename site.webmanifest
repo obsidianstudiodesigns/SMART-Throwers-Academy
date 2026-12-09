@@ -1,0 +1,14 @@
+{
+  "name": "SMART Throwers Academy",
+  "short_name": "SMART Throwers",
+  "description": "Specialist shot put and discus coaching.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f4f6",
+  "theme_color": "#1b2840",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
